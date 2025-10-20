@@ -1,0 +1,216 @@
+
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6; /* Light gray-blue background */
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+h1, h2, h3 { /* Type Selector */
+    color: #1a4d2e; /* Deep forest green for headings */
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+}
+
+h1 {
+    font-size: 2.2em;
+}
+
+h2 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #a8c6a0; /* Light green separator */
+    padding-bottom: 0.2em;
+    margin-bottom: 1em;
+}
+
+p { /* Type Selector */
+    margin-bottom: 1em;
+}
+
+a { /* Type Selector */
+    color: #4a8d41; /* Slightly brighter green for links */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: #333;
+    text-decoration: underline;
+}
+
+ul, ol { /* Type Selector */
+    margin-bottom: 1.5em;
+    padding-left: 25px;
+}
+
+table { /* Type Selector */
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5em 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #1a4d2e;
+    color: white;
+    font-weight: bold;
+}
+
+/* ==================================== */
+/* 2. Layout (ID and Type Selectors) */
+/* ==================================== */
+
+#main-header { /* ID Selector */
+    background-color: #1a4d2e;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    padding: 0;
+}
+
+nav li {
+    margin-left: 20px;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+nav a:hover, .nav-active { /* Class Selector used with Type Selector */
+    background-color: #4a8d41;
+    border-radius: 5px;
+    text-decoration: none !important;
+}
+
+/* Main Content Area Styling */
+main { /* Type Selector */
+    padding: 20px 5%;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: white;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+#home-main {
+    display: flex;
+    flex-direction: column;
+}
+
+#profile-image-container {
+    text-align: center;
+}
+
+#profile-image-container img {
+    border-radius: 50%;
+    border: 5px solid #a8c6a0;
+    object-fit: cover;
+    margin: 1em 0;
+}
+
+#main-footer { /* ID Selector */
+    background-color: #333;
+    color: #ccc;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.8em;
+}
+
+/* ==================================== */
+/* 3. Component/Detail Styles (Class Selectors) */
+/* ==================================== */
+
+.description { /* Class Selector */
+    font-style: italic;
+    color: #555;
+}
+
+.cta-button { /* Class Selector */
+    display: inline-block;
+    background-color: #4a8d41;
+    color: white !important;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    text-decoration: none !important;
+}
+
+.cta-button:hover {
+    background-color: #1a4d2e;
+}
+
+.profile-summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+#intro-text { /* ID Selector */
+    flex: 2;
+    min-width: 300px;
+}
+
+.latest-project, .job-entry, .goal-item { /* Class Selector */
+    margin-bottom: 2em;
+    padding: 15px;
+    border-left: 5px solid #4a8d41;
+    background-color: #f9f9f9;
+}
+
+#contact-list {
+    list-style: none;
+    padding: 0;
+}
+
+#contact-list li {
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+/* Specific styling for nested lists */
+#nested-hobbies > li { /* Nested Selector */
+    font-weight: bold;
+}
+
+.nested-level-2 { /* Class Selector */
+    list-style-type: circle;
+}
+
+/* Responsive Design for smaller screens */
+@media (max-width: 768px) {
+    #main-header {
+        flex-direction: column;
+        text-align: center;
+    }
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav li {
+        margin: 5px 0;
+    }
+    .profile-summary {
+        flex-direction: column-reverse;
+    }
+}
